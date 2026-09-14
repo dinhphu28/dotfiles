@@ -16,16 +16,18 @@ vim.opt.spelllang = "en_us"
 -- vim.opt.spell = true
 
 -- Disable spotless diagnostics java
-vim.lsp.handlers["textDocument/publishDiagnostics"] = function(_, result, ctx, config)
-  local client = vim.lsp.get_client_by_id(ctx.client_id)
-  if client and client.name == "jdtls" then
-    local filtered_diagnostics = {}
-    for _, diag in ipairs(result.diagnostics) do
-      if not (diag.source and diag.source:lower():find("spotless")) then
-        table.insert(filtered_diagnostics, diag)
-      end
-    end
-    result.diagnostics = filtered_diagnostics
-  end
-  vim.lsp.diagnostic.on_publish_diagnostics(_, result, ctx, config)
-end
+-- vim.lsp.handlers["textDocument/publishDiagnostics"] = function(_, result, ctx, config)
+--   local client = vim.lsp.get_client_by_id(ctx.client_id)
+--   if client and client.name == "jdtls" then
+--     local filtered_diagnostics = {}
+--     for _, diag in ipairs(result.diagnostics) do
+--       if not (diag.source and diag.source:lower():find("spotless")) then
+--         table.insert(filtered_diagnostics, diag)
+--       end
+--     end
+--     result.diagnostics = filtered_diagnostics
+--   end
+--   vim.lsp.diagnostic.on_publish_diagnostics(_, result, ctx, config)
+-- end
+
+vim.o.exrc = true
