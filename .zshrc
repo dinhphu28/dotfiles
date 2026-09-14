@@ -120,3 +120,8 @@ export PATH="$HOME/.jenv/bin:$PATH"
 eval "$(jenv init -)"
 export PATH="$HOME/.jenv/bin:$PATH"
 eval "$(jenv init -)"
+
+
+alias neofetch="neofetch --source ~/ascii/dinhphu28.txt"
+alias fastfetch="fastfetch -l ~/ascii/dinhphu28.txt"
+
