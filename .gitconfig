@@ -34,3 +34,14 @@
 
 [credential]
 	helper = op
+
+; these are for all using 'op' as credential helper and except for GitHub
+[credential "https://github.com"]
+	helper = 
+	helper = !/home/linuxbrew/.linuxbrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/home/linuxbrew/.linuxbrew/bin/gh auth git-credential
+[credential]
+	helper = cache --timeout=28800
+	helper = op
