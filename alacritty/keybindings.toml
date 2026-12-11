@@ -4,5 +4,26 @@
     { key = "C", mods = "Alt", action = "Copy" },
     { key = "V", mods = "Alt", action = "Paste" },
     { key = "T", mods = "Alt", action = "CreateNewWindow" },
+
+    # Try 1
+    # # 💻 Jump to Laptop Font Size (11.0)
+    # { key = "L", mods = "Alt", command = { program = "alacritty", args = ["msg", "config", "font.size=11.0"] } },
+    #
+    # # 🖥️ Jump to External Screen Font Size (9.0)
+    # { key = "E", mods = "Alt", command = { program = "alacritty", args = ["msg", "config", "font.size=9.0"] } }
+
+    # Try 2
+    # # 💻 Jump to Laptop Font Size (11.0)
+    # { key = "L", mods = "Alt", command = { program = "zsh", args = ["-c", "alacritty msg config font.size=11.0"] } },
+    #
+    # # 🖥️ Jump to External Screen Font Size (9.0)
+    # { key = "E", mods = "Alt", command = { program = "zsh", args = ["-c", "alacritty msg config font.size=9.0"] } }
+
+    # Try 3
+    # 🖥️ Create a standard window for your External Screen (uses your default 9.0 size)
+    # { key = "T", mods = "Alt", action = "CreateNewWindow" },
+
+    # 💻 Create a dedicated window for your Laptop Screen (forces exactly 11.0 size)
+    { key = "N", mods = "Alt", command = { program = "alacritty", args = ["-o", 'font.size=11.0'] } },
   ]
 

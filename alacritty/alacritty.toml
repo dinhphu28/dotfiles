@@ -14,7 +14,7 @@ import = [
 
 [font]
   normal = { family = "MesloLGS NF", style = "Regular" }
-  size = 9.0
+  size = 11.0
 
 # [colors.primary]
 #   background = "#000000"
